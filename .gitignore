@@ -1,0 +1,42 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+*.pyo
+.eggs/
+
+# Virtual environments
+venv/
+env/
+.venv/
+ENV/
+
+# PyTorch / training artefacts
+*.pt
+*.pth
+*.ckpt
+
+# Dataset (downloaded automatically)
+data/
+
+# Results (generated during training)
+results/
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
